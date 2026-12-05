@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added architecture, data-flow, and cross-platform and local AI planning documentation with PlantUML and draw.io diagrams.
+
 ## 0.7.29 (build 52) · 2026-12-02
 
 - Added an anonymised interface screenshot to the README files.
